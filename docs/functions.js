@@ -34,7 +34,7 @@
         const saved = localStorage.getItem('imageConverterTheme');
         if (saved === 'dark' || saved === 'light') return saved;
         if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
-        return 'light';
+        return 'dark';
     }
 
     function applyTheme(theme) {
